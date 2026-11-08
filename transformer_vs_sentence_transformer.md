@@ -15,7 +15,7 @@ Takes the result of the self attentions step and apply a triangular mask thereby
 #### the sentence transformer
 Apply a [mean/average pooling](#average/mean-pooling) to the result of the transformer block.
 #### the transformer
-Takes the vector representing the last token from the result of the transformer block, dot product it with the transpose of a hidden wight matrix of shape [vocab size / model dimensions].
+Takes the vector representing the last token from the result of the transformer block, dot product it with the transpose of a hidden weight matrix of shape [vocab size / model dimensions].
 The resulting vector is then softmaxed. We take the index of the max arg of the vector as our next token.
 
 
